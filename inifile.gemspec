@@ -10,7 +10,7 @@ Gem::Specification.new do |spec|
   spec.email         = ["tim.pease@gmail.com"]
   spec.summary       = %q{INI file reader and writer with environment variable and section references}
   spec.description   = %q{IniFile is a pure ruby gem that can read and write most INI file formats. Values can refer to environment variables with ENV['NAME'] and to earlier values of the same file with ${SECTION:NAME} or ${NAME}.}
-  spec.homepage      = "https://rubygems.org/gems/inifile"
+  spec.homepage      = "https://github.com/EcoFinSys-LLC/inifile"
   spec.license       = "MIT"
 
   spec.required_ruby_version = ">= 1.9.3"
